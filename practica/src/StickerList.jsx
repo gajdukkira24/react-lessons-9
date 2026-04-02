@@ -16,7 +16,7 @@ function StickerList({ stickers, onSelect }) {
           key={index}
           img={item.img}
           label={item.label}
-          onClick={onSelect}  // передаємо функцію для вибору стікера
+          onClick={onSelect}  
         />
       ))}
     </List>
